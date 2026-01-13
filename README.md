@@ -131,28 +131,6 @@ The application initializes with:
 - 3 sample games (Zelda: BOTW, Resident Evil 4, Minecraft)
 - 1 admin user (username: admin0, check database.js for credentials)
 
-## Game Schema
-
-```javascript
-{
-  id: Number,
-  title: String,
-  developer: String,
-  publisher: String,
-  releaseYear: Number
-}
-```
-
-## User Schema
-
-```javascript
-{
-  id: Number,
-  username: String,
-  password: String,  // Hashed with bcrypt
-  role: String       // 'Admin' or 'Regular' (default)
-}
-```
 
 ## Example Usage
 
@@ -240,19 +218,6 @@ The application includes two types of logging:
 - Role-based access control
 - Token expiration (1 hour)
 - Input validation with Joi
-
-## Error Handling
-
-The API returns appropriate HTTP status codes:
-- `200` - Success
-- `201` - Created
-- `204` - No Content (successful deletion)
-- `400` - Bad Request
-- `401` - Unauthorized
-- `403` - Forbidden
-- `404` - Not Found
-- `409` - Conflict (e.g., username taken)
-- `500` - Internal Server Error
 
 ## License
 
